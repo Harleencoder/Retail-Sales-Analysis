@@ -1,42 +1,76 @@
 # Retail Sales & Business Performance Analysis
 
-A beginner-friendly data analytics case study using Python, Pandas, SQLite SQL and Matplotlib. It explores sales, profitability, product and regional performance, repeat purchases and discounts using **synthetic retail data**. No real customer information is included.
+A data analytics project focused on retail sales,
+profitability, customer purchasing behaviour and
+business decision-making using synthetic retail data.
 
-![Retail performance dashboard](results/dashboard.png)
+## Dashboard
 
-## Business questions
-- How much revenue and gross profit did the sample business generate?
-- Which categories, products and regions perform best?
-- How do monthly sales and margins vary?
-- What share of customers purchase repeatedly?
-- How does gross margin vary with discount levels?
+- [View Power BI Dashboard (PDF)](Retail_Sales_Dashboard.pdf)
+- [Download Interactive Power BI Report](Retail_Sales_Dashboard.pbix)
 
-## Run locally
-Requires Python 3.10+.
-```bash
-python -m pip install -r requirements.txt
-python analysis.py
-```
-The sample CSV is included. To regenerate it reproducibly, run `python generate_data.py` first.
+## Technologies Used
 
-## Files
-- `data/sales.csv` — 502 synthetic rows with intentional data quality issues.
-- `generate_data.py` — reproducible sample generator.
-- `analysis.py` — cleaning, KPI calculations, SQL execution and visualization.
-- `queries.sql` — seven business analysis queries.
-- `results/` — cleaned data, query summaries, SQLite database, dashboard and findings.
+- Python
+- Pandas
+- SQL (SQLite)
+- Matplotlib
+- Microsoft Power BI
 
-## Methods
-Remove exact duplicates, reject incomplete and invalid rows, calculate net sales revenue and gross profit, aggregate with SQL, and visualize findings using Matplotlib. Each order contains one product.
-- Revenue = quantity × unit price × (1 − discount)
-- Gross profit = revenue − quantity × unit cost
-- Gross margin = gross profit / revenue × 100
-- Repeat customer rate = customers with multiple orders / unique customers × 100
+## Project Objectives
 
-The full findings and recommendations are in [results/findings.md](results/findings.md).
+- Clean and preprocess retail sales data.
+- Calculate key business performance indicators.
+- Analyze monthly sales and profitability trends.
+- Identify top-performing products and categories.
+- Explore regional performance and repeat purchases.
 
-## Limitations
-The data is generated for educational purposes. Results do not describe a real business. Costs exclude overhead, tax, delivery and returns. Discount comparisons are descriptive and do not establish causation.
+## Key Performance Indicators
 
-## Development note
-This starter project was generated with AI assistance; review, run and adapt the analysis before presenting it as your own portfolio work.
+| Metric | Value |
+|---|---:|
+| Valid Orders | 498 |
+| Total Revenue | INR 13,88,292.50 |
+| Gross Profit | INR 4,92,712.50 |
+| Gross Profit Margin | 35.49% |
+| Average Order Value | INR 2,787.74 |
+
+## Key Findings
+
+- Electronics generated the highest revenue.
+- Backpack was the most profitable product.
+- June recorded the highest monthly revenue.
+- The West region generated the highest regional revenue.
+- Higher discounts were associated with lower margins.
+
+## Project Structure
+
+- data/ - Synthetic retail sales dataset
+- results/ - Cleaned data and analytical findings
+- analysis.py - Data cleaning and analysis
+- generate_data.py - Sample data generation
+- queries.sql - Business analysis queries
+- Retail_Sales_Dashboard.pbix - Interactive report
+- Retail_Sales_Dashboard.pdf - Dashboard preview
+- requirements.txt - Python dependencies
+
+## How to Run
+
+Install the required libraries:
+
+    pip install -r requirements.txt
+
+Execute the analysis:
+
+    python analysis.py
+
+Open the PBIX file using Power BI Desktop
+to explore the interactive dashboard.
+
+## Note
+
+This is an educational project using synthetic data.
+The findings do not represent an actual business.
+The Python starter code was developed with AI
+assistance, and the Power BI dashboard was created
+manually.
